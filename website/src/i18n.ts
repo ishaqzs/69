@@ -3,8 +3,9 @@ import { initReactI18next } from "react-i18next";
 
 import enStrings from "./locales/en.json";
 import psStrings from "./locales/ps.json";
+import noStrings from "./locales/no.json";
 import faStrings from "./locales/fa.json";
-
+import zhStrings from "./locales/zh.json";
 type Resource = {
   translation: any;
   caption: string;
@@ -19,7 +20,10 @@ type Resources = {
 export const resources: Resources = {
   en: { translation: enStrings, caption: "English", localCaption: "English" },
   ps: { translation: psStrings, caption: "پښتو", localCaption: "پښتو" },
-  fa: { translation: psStrings, caption: "فارسی", localCaption: "فارسی" },
+  no: { translation: noStrings, caption: "Norsk", localCaption: "Norsk" },
+  fa: { translation: faStrings, caption: "فارسی", localCaption: "فارسی" },
+  zh: { translation: zhStrings, caption: "中文", localCaption: "中文" },
+
 };
 
 i18n
