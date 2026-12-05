@@ -19,6 +19,7 @@ export default class MyDocument extends Document {
     return (
       <Html lang={i18n.language} dir={getLanguageDirection(i18n.language)}>
         <Head>
+          <meta property="og:site_name" content="Isak Khan" />
           {/* PWA primary color */}
           {/* <meta name="theme-color" content={theme.palette.primary.main} /> */}
 
@@ -27,7 +28,7 @@ export default class MyDocument extends Document {
           <link rel="stylesheet" href={`${VAZIRMATN_RD_CSS_URL}`} />
           <meta
             name="google-site-verification"
-            content="v72sT8531QWOoHM33Mo9OZLfpmImBlCUCUuQp5zYS2Y"
+            content="v72sT8531QWOoHM33Mo9OZLfpmImBlCUCuQp5zYS2Y"
           />
 
           {/* Inject MUI styles first to match with the prepend: true configuration. */}
