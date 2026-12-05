@@ -19,7 +19,6 @@ export default class MyDocument extends Document {
     return (
       <Html lang={i18n.language} dir={getLanguageDirection(i18n.language)}>
         <Head>
-          <meta property="og:site_name" content="Isak Khan" />
           {/* PWA primary color */}
           {/* <meta name="theme-color" content={theme.palette.primary.main} /> */}
 
