@@ -28,7 +28,7 @@ export function IndexLayout() {
         <Grid
           container
           mt={1}
-          mb={4}
+          mb={0}
           px={2}
           wrap="wrap"
           maxWidth="md"
@@ -37,9 +37,9 @@ export function IndexLayout() {
         >
           <Grid item lg={6} md={6} xs={12}>
             <Box
-              my={2}
+              my={0}
               sx={{
-                mb: 2,
+                mb: 0,
                 "@media (max-width: 480px)": { mb: 0 },
                 textAlign: "center",
               }}
