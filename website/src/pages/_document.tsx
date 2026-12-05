@@ -4,7 +4,6 @@ import createEmotionServer from "@emotion/server/create-instance";
 import createCache from "@emotion/cache";
 import i18n, { getLanguageDirection } from "../i18n";
 import {
-  BASE_PATH,
   VAZIRMATN_CSS_URL,
   VAZIRMATN_RD_CSS_URL,
 } from "../lib/constants";
@@ -22,7 +21,7 @@ export default class MyDocument extends Document {
           {/* PWA primary color */}
           {/* <meta name="theme-color" content={theme.palette.primary.main} /> */}
 
-          <link rel="shortcut icon" href={`${BASE_PATH}/Isak_Khan.svg`} />
+          <link rel="shortcut icon" href="/Isak_Khan.svg" />
           <link rel="stylesheet" href={`${VAZIRMATN_CSS_URL}`} />
           <link rel="stylesheet" href={`${VAZIRMATN_RD_CSS_URL}`} />
           <meta
