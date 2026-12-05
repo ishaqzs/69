@@ -6,7 +6,7 @@ import { useTranslation } from "react-i18next";
 
 import { getLanguageDirection } from "../i18n";
 import {
-  convertNumberToPersian,
+  convertNumberToPashto,
   formatNumber,
   useWindowSize,
 } from "../lib/utils";
@@ -124,8 +124,8 @@ export const DonationList = (props: Props) => {
                           opacity: 0.5,
                         }}
                       >
-                        {i18n.language === "fa"
-                          ? convertNumberToPersian(formatNumber(d.amount, "٬"))
+                        {i18n.language === "ps"
+                          ? convertNumberToPashto(formatNumber(d.amount, "٬"))
                           : formatNumber(d.amount, ",")}
                       </div>
                     </a>
