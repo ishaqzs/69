@@ -148,12 +148,25 @@ export function IndexLayout() {
               </svg>
             }
           >
-            <img
-              src="/i/ig.svg"
-              alt="Instagram"
+            <svg
               height="18"
-              style={{ display: "block", flexShrink: 0, color: "#000" }}
-            />
+              viewBox="0 0 148.35786 32.804337"
+              role="img"
+              aria-label="Instagram"
+              style={{ display: "block", flexShrink: 0, width: 82 }}
+            >
+              <text
+                x="0"
+                y="25"
+                fill="#000"
+                fontFamily="Arial, sans-serif"
+                fontSize="24"
+                fontWeight="600"
+                letterSpacing="-0.8"
+              >
+                Instagram
+              </text>
+            </svg>
           </Button>
         </Box>
         <Box
