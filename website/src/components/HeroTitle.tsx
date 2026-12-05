@@ -26,7 +26,7 @@ export const HeroTitle = () => {
         "hero_title",
         i18n.language == "en"
           ? {
-              lng: "fa",
+              lng: "en",
             }
           : undefined,
       )}
