@@ -8,7 +8,7 @@ export const Meta = () => {
   return (
     <Head>
       <meta name="theme-color" content={theme.palette.background.default} />
-      <meta name="description" content={`صفحه رسمی ${SITE_NAME}.`} />
+      <meta name="description" content={SITE_NAME} />
     </Head>
   );
 };
