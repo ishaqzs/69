@@ -99,6 +99,8 @@ export function IndexLayout() {
               {t("github")}
             </Button>
           </Link>
+        </Box>
+        <Box sx={{ mt: 0, mb: 2 }}>
           <Button
             component="a"
             href="https://instagram.com/isak.khans"
@@ -158,7 +160,7 @@ export function IndexLayout() {
               <text
                 x="0"
                 y="25"
-                fill="#000"
+                fill="#000000"
                 fontFamily="Arial, sans-serif"
                 fontSize="24"
                 fontWeight="600"
