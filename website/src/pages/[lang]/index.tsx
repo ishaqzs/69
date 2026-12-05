@@ -11,7 +11,6 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 
 import { Layout } from "../../components/Layout";
 import Link from "../../Link";
-import { SITE_NAME } from "../../lib/constants";
 import { getLanguages, getLocalCaption } from "../../i18n";
 import { HeroTitle } from "../../components/HeroTitle";
 
@@ -100,6 +99,18 @@ export function IndexLayout() {
               {t("github")}
             </Button>
           </Link>
+          <Button
+            component="a"
+            href="https://instagram.com/isak.khans"
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="outlined"
+            color="inherit"
+            size="large"
+            sx={{ color: theme.palette.text.primary }}
+          >
+            Instagram
+          </Button>
         </Box>
         <Box
           maxWidth="md"
