@@ -22,12 +22,12 @@ export default class MyDocument extends Document {
           {/* PWA primary color */}
           {/* <meta name="theme-color" content={theme.palette.primary.main} /> */}
 
-          <link rel="shortcut icon" href={`${BASE_PATH}/images/favicon.ico`} />
+          <link rel="shortcut icon" href={`${BASE_PATH}/Isak_Khan.svg`} />
           <link rel="stylesheet" href={`${VAZIRMATN_CSS_URL}`} />
           <link rel="stylesheet" href={`${VAZIRMATN_RD_CSS_URL}`} />
           <meta
             name="google-site-verification"
-            content="fH67FIc8xNjgi4rXOewEOyoD47R-Lea64zGEwz-L77U"
+            content="v72sT8531QWOoHM33Mo9OZLfpmImBlCUCUuQp5zYS2Y"
           />
 
           {/* Inject MUI styles first to match with the prepend: true configuration. */}
