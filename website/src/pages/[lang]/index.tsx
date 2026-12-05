@@ -5,7 +5,6 @@ import Grid from "@mui/material/Grid";
 import Typography from "@mui/material/Typography";
 import Box from "@mui/material/Box";
 import { useTranslation } from "react-i18next";
-import DownloadIcon from "@mui/icons-material/Download";
 import Button from "@mui/material/Button";
 import DocIcon from "@mui/icons-material/MenuBookOutlined";
 import LabIcon from "@mui/icons-material/ScienceOutlined";
@@ -13,7 +12,7 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 
 import { Layout } from "../../components/Layout";
 import Link from "../../Link";
-import { DOWNLOAD_URL, SITE_NAME, TAG_NAME } from "../../lib/constants";
+import { SITE_NAME, TAG_NAME } from "../../lib/constants";
 import { DonationView } from "../../components/DonationView";
 import { getLanguages, getLocalCaption } from "../../i18n";
 import { HeroTitle } from "../../components/HeroTitle";
@@ -60,30 +59,57 @@ export function IndexLayout() {
           <Grid item lg={6} md={6} xs={12}>
             <Box sx={{ textAlign: "center" }}>
               <Button
+                component="a"
+                href="https://instagram.com/isak.khans"
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="outlined"
+                size="large"
+                startIcon={
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="url(#instagram-gradient)"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <defs>
+                      <linearGradient id="instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stopColor="#fced77" />
+                        <stop offset="30%" stopColor="#f58529" />
+                        <stop offset="60%" stopColor="#dd2a7b" />
+                        <stop offset="85%" stopColor="#8134af" />
+                        <stop offset="100%" stopColor="#515bd4" />
+                      </linearGradient>
+                    </defs>
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                }
                 sx={{
                   mt: 1,
                   fontSize: "1.2rem",
+                  color: "#000",
+                  backgroundColor: "#fff",
+                  borderColor: "#000",
                   "&:hover": {
-                    backgroundColor:
-                      theme.palette.mode === "light" ? "#fff4e8" : undefined,
+                    backgroundColor: "#f5f5f5",
+                    borderColor: "#000",
                   },
-                  border: "1px solid black",
                 }}
-                variant="contained"
-                color="download"
-                href={DOWNLOAD_URL}
-                endIcon={<DownloadIcon fontSize="small" />}
-                size="large"
               >
-                {t("downlod_full_package")}
+                Instagram
               </Button>
               <Typography
                 component="h6"
-                // gutterBottom
                 sx={{ fontWeight: "normal", mt: 1 }}
               >
-                {/* {t("version")} {TAG_NAME} */}
-                {t("version")} v33.003
+                {t("version")}
               </Typography>
             </Box>
           </Grid>
@@ -249,4 +275,3 @@ const Index = () => {
 export default Index;
 
 export { getStaticProps, getStaticPaths } from "../../lib/getStatic";
-
