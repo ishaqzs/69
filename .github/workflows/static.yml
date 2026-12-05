@@ -34,8 +34,8 @@ jobs:
           NEXT_PUBLIC_BASE_PATH: "/i"
         run: yarn build && yarn next export
 
-      - name: Copy wordmark into Pages output
-        run: cp instagram-wordmark.svg website/out/instagram-wordmark.svg
+      - name: Copy Instagram logo into Pages output
+        run: cp ig.svg website/out/ig.svg
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
