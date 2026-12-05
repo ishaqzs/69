@@ -17,9 +17,9 @@ type Resources = {
 
 // the translations
 export const resources: Resources = {
-  en: { translation: faStrings, caption: "English", localCaption: "English" },
+  en: { translation: enStrings, caption: "English", localCaption: "English" },
   ps: { translation: psStrings, caption: "پښتو", localCaption: "پښتو" },
-  fa: { translation: enStrings, caption: "فارسی", localCaption: "فارسی" },
+  fa: { translation: psStrings, caption: "فارسی", localCaption: "فارسی" },
 };
 
 i18n
