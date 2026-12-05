@@ -1,39 +1,27 @@
 import { useTheme } from "@mui/material/styles";
 import Head from "next/head";
 import { useRouter } from "next/router";
-import { SITE_NAME } from "../lib/constants";
-import enStrings from "../locales/en.json";
-
-const OG_SITE_NAMES: Record<string, string> = {
-  en: "Isak Khan",
-  no: "Isak Khan",
-  ps: "ایساک خان",
-  fa: "ایساک خان",
-  zh: "伊萨克·汗",
-};
+import { useTranslation } from "react-i18next";
 
 export const Meta = () => {
   const theme = useTheme();
   const router = useRouter();
+  const { t } = useTranslation(undefined, { keyPrefix: "index" });
   const pathParts = router.asPath.split("?")[0].split("/").filter(Boolean);
   const firstPart = pathParts[0];
   const language = ["en", "no", "ps", "fa", "zh"].includes(firstPart)
     ? firstPart
     : "en";
   const isDefaultRoute = !firstPart;
-  const siteName = OG_SITE_NAMES[language];
 
   return (
     <Head>
       <meta name="theme-color" content={theme.palette.background.default} />
       <meta
         name="description"
-        content={isDefaultRoute ? enStrings.index.description : SITE_NAME}
+        content={isDefaultRoute ? t("description") : t("description")}
       />
-      <meta
-        property="og:site_name"
-        content={isDefaultRoute ? enStrings.index.site_name : siteName}
-      />
+      <meta property="og:site_name" content={t("site_name")} />
       <meta
         property="og:locale"
         content={
