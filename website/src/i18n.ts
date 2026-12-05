@@ -18,7 +18,7 @@ type Resources = {
 // the translations
 export const resources: Resources = {
   en: { translation: faStrings, caption: "English", localCaption: "English" },
-  ps: { translation: arStrings, caption: "پښتو", localCaption: "پښتو" },
+  ps: { translation: psStrings, caption: "پښتو", localCaption: "پښتو" },
   fa: { translation: enStrings, caption: "فارسی", localCaption: "فارسی" },
 };
 
@@ -36,7 +36,7 @@ i18n
   });
 
 export function getLanguageDirection(lang: string): "rtl" | "ltr" {
-  return ["fa", "ar"].includes(lang) ? "rtl" : "ltr";
+  return ["ps", "fa"].includes(lang) ? "rtl" : "ltr";
 }
 
 export function getLocalCaption(lang: string): string | null {
