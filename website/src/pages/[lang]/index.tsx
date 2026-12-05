@@ -1,4 +1,3 @@
-import { useRouter } from "next/router";
 import Head from "next/head";
 import { useTheme } from "@mui/material/styles";
 import Grid from "@mui/material/Grid";
@@ -12,14 +11,14 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 
 import { Layout } from "../../components/Layout";
 import Link from "../../Link";
-import { SITE_NAME, TAG_NAME } from "../../lib/constants";
+import { SITE_NAME } from "../../lib/constants";
 import { DonationView } from "../../components/DonationView";
 import { getLanguages, getLocalCaption } from "../../i18n";
 import { HeroTitle } from "../../components/HeroTitle";
 
 export function IndexLayout() {
   const theme = useTheme();
-  const { t, i18n } = useTranslation(undefined, { keyPrefix: "index" });
+  const { t } = useTranslation(undefined, { keyPrefix: "index" });
 
   return (
     <>
@@ -93,24 +92,22 @@ export function IndexLayout() {
                 }
                 sx={{
                   mt: 1,
-                  fontSize: "1.2rem",
-                  color: "#000",
                   backgroundColor: "#fff",
                   borderColor: "#000",
+                  color: "#000",
                   "&:hover": {
                     backgroundColor: "#f5f5f5",
                     borderColor: "#000",
                   },
                 }}
               >
-                Instagram
+                <img
+                  src="/instagram-wordmark.svg"
+                  alt="Instagram"
+                  height="18"
+                  style={{ display: "block", flexShrink: 0 }}
+                />
               </Button>
-              <Typography
-                component="h6"
-                sx={{ fontWeight: "normal", mt: 1 }}
-              >
-                {t("version")}
-              </Typography>
             </Box>
           </Grid>
         </Grid>
@@ -244,12 +241,7 @@ export function IndexLayout() {
           }}
         >
           {getLanguages().map((lang: string) => (
-            <Link
-              key={lang}
-              href=""
-              lang={lang}
-              noLinkStyle
-            >
+            <Link key={lang} href="" lang={lang} noLinkStyle>
               {getLocalCaption(lang)}{" "}
             </Link>
           ))}
