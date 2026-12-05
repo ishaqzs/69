@@ -105,11 +105,55 @@ export function IndexLayout() {
             target="_blank"
             rel="noopener noreferrer"
             variant="outlined"
-            color="inherit"
             size="large"
-            sx={{ color: theme.palette.text.primary }}
+            sx={{
+              backgroundColor: "#fff",
+              borderColor: "#000",
+              color: "#000",
+              "&:hover": {
+                backgroundColor: "#f5f5f5",
+                borderColor: "#000",
+              },
+            }}
+            startIcon={
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="url(#instagram-gradient)"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient
+                    id="instagram-gradient"
+                    x1="0%"
+                    y1="100%"
+                    x2="100%"
+                    y2="0%"
+                  >
+                    <stop offset="0%" stopColor="#fced77" />
+                    <stop offset="30%" stopColor="#f58529" />
+                    <stop offset="60%" stopColor="#dd2a7b" />
+                    <stop offset="85%" stopColor="#8134af" />
+                    <stop offset="100%" stopColor="#515bd4" />
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            }
           >
-            Instagram
+            <img
+              src="/i/ig.svg"
+              alt="Instagram"
+              height="18"
+              style={{ display: "block", flexShrink: 0, color: "#000" }}
+            />
           </Button>
         </Box>
         <Box
