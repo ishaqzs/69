@@ -85,7 +85,7 @@ export function formatNumber(x: number, separator: string) {
   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, separator);
 }
 
-export function convertNumberToPersian(x: number | string) {
+export function convertNumberToPashto(x: number | string) {
   var nums: any = {
     0: "۰",
     1: "۱",
