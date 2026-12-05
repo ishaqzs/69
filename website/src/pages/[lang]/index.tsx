@@ -234,10 +234,12 @@ export function IndexLayout() {
 }
 
 const Index = () => {
+  const { t } = useTranslation(undefined, { keyPrefix: "index" });
+
   return (
     <Layout>
       <Head>
-        <title>{SITE_NAME}</title>
+        <title>{t("site_title")}</title>
       </Head>
       <IndexLayout />
     </Layout>
@@ -247,3 +249,4 @@ const Index = () => {
 export default Index;
 
 export { getStaticProps, getStaticPaths } from "../../lib/getStatic";
+
