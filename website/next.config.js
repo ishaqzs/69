@@ -2,5 +2,5 @@
 module.exports = {
   reactStrictMode: true,
 
-  basePath: process.env.NEXT_PUBLIC_BASE_PATH === "/" ? "" : "/69",
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH === "/" ? "" : "/i",
 };
