@@ -42,7 +42,6 @@ export const DonationView = () => {
         width: "100%",
       }}
     >
-      <p>{t("payment_title")}</p>
       <p style={{ marginTop: 0 }}>
         <Button
           component="a"
