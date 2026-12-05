@@ -12,7 +12,6 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 import { Layout } from "../../components/Layout";
 import Link from "../../Link";
 import { SITE_NAME } from "../../lib/constants";
-import { DonationView } from "../../components/DonationView";
 import { getLanguages, getLocalCaption } from "../../i18n";
 import { HeroTitle } from "../../components/HeroTitle";
 
@@ -101,19 +100,6 @@ export function IndexLayout() {
               {t("github")}
             </Button>
           </Link>
-        </Box>
-        <Box
-          maxWidth="md"
-          sx={{ display: "flex", justifyContent: "center", width: "100%" }}
-        >
-          <Box
-            sx={{
-              mx: 2,
-              width: "100%",
-            }}
-          >
-            <DonationView />
-          </Box>
         </Box>
         <Box
           maxWidth="md"

@@ -5,11 +5,3 @@ export type Doc = {
   date: string;
   content: string;
 };
-
-export type Donation = {
-  date: string;
-  name: string;
-  img: string;
-  web: string;
-  amount: number;
-};
