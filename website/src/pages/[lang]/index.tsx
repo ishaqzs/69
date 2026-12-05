@@ -102,7 +102,7 @@ export function IndexLayout() {
                 }}
               >
                 <img
-                  src="/i/instagram-wordmark.svg"
+                  src="/i/ig.svg"
                   alt="Instagram"
                   height="18"
                   style={{ display: "block", flexShrink: 0 }}
